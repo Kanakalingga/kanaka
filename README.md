@@ -1,0 +1,2 @@
+# kanaka
+Tugas prakarya
